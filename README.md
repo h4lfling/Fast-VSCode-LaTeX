@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 # PROJECT OUTLINE 
 This project provides a simple script to check for and batch install the following tools aimed at a minimal LaTeX development setup on VS Code.
 
