@@ -1,4 +1,4 @@
-# ========== LAMECleaf ==========
+# ========== LaTeXCode ==========
 # The installation script for (hopefully) all you need
 # to use LaTeX on your PC with comprehensive VS Code keybindings.
 #
@@ -51,17 +51,15 @@
 #   "latexmk"            # Debugging capabilities for VS Code
 #
 # HOW TO USE
-#   Run .\LAMECleaf.ps1 on a PowerShell window to start.
+#   Run .\LaTeXCode.ps1 on a PowerShell window to start.
 #
 #   To skip installations of already installed programs run:
-#     Run .\LAMECleaf.ps1 -SkipExisting
+#     Run .\LaTeXCode.ps1 -SkipExisting
 #   To force reinstallation of all necessay programs run:
-#     Run .\LAMECleaf.ps1 -Force
+#     Run .\LaTeXCode.ps1 -Force
 #   If you run into problems using cached installation files do:
-#     Run .\LAMECleaf.ps1 -Force -ClearCache
+#     Run .\LaTeXCode.ps1 -Force -ClearCache
 #
-# Version: beta-4.
-# Date:    14-11-2025.
 # by h4lfling.
 #
 
