@@ -8,7 +8,7 @@ This project provides a simple script to check for and batch install the followi
 - `latex-workshop` VS Code extension [always the latest]
 
 # HOW TO USE
-Run .\LAMECleaf.ps1 on a PowerShell window to start.
+Run `.\LaTeXCode.ps1` on a PowerShell window to start.
 
 - To skip installations of already installed programs run: `.\LaTeXCode.ps1 -SkipExisting`
 
